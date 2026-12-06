@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T15:44:50.073Z",
+  "syncedAt": "2026-12-06T15:46:46.562Z",
   "source": "https://apminifootball.mygol.es/api/teams/9157/details/742",
   "matches": [
     {
@@ -190,6 +190,17 @@
     },
     {
       "position": 5,
+      "team": "CD Póvoa de Santo Adrião",
+      "played": 8,
+      "wins": 3,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 21,
+      "goalsAgainst": 21,
+      "points": 10
+    },
+    {
+      "position": 6,
       "team": "Eleven K",
       "played": 7,
       "wins": 2,
@@ -200,7 +211,7 @@
       "points": 7
     },
     {
-      "position": 6,
+      "position": 7,
       "team": "ACMI",
       "played": 7,
       "wins": 1,
@@ -211,25 +222,14 @@
       "points": 7
     },
     {
-      "position": 7,
-      "team": "CD Póvoa de Santo Adrião",
-      "played": 7,
-      "wins": 2,
-      "draws": 1,
-      "losses": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 21,
-      "points": 7
-    },
-    {
       "position": 8,
       "team": "La Weed Squadra",
-      "played": 7,
+      "played": 8,
       "wins": 0,
       "draws": 0,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 0,
-      "goalsAgainst": 21,
+      "goalsAgainst": 24,
       "points": 0
     }
   ],
@@ -689,10 +689,10 @@
       "date": "1901-01-01T00:00:00+00:00",
       "home": "CD Póvoa de Santo Adrião",
       "away": "La Weed Squadra",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 0,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-8-2",
