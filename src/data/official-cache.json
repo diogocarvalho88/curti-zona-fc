@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T15:46:46.562Z",
+  "syncedAt": "2026-12-07T19:51:20.713Z",
   "source": "https://apminifootball.mygol.es/api/teams/9157/details/742",
   "matches": [
     {
@@ -88,8 +88,8 @@
       "date": "2026-12-06T21:00:00+00:00",
       "home": "Jameson FC",
       "away": "Curti Zona FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 5,
       "venue": "Funsports Alfragide"
     },
     {
@@ -147,45 +147,45 @@
     {
       "position": 1,
       "team": "Estrelas FC",
-      "played": 7,
-      "wins": 6,
+      "played": 8,
+      "wins": 7,
       "draws": 0,
       "losses": 1,
-      "goalsFor": 35,
-      "goalsAgainst": 7,
-      "points": 18
+      "goalsFor": 44,
+      "goalsAgainst": 10,
+      "points": 21
     },
     {
       "position": 2,
       "team": "Calmex FC",
-      "played": 7,
-      "wins": 6,
+      "played": 8,
+      "wins": 7,
       "draws": 0,
       "losses": 1,
-      "goalsFor": 26,
-      "goalsAgainst": 17,
-      "points": 18
+      "goalsFor": 33,
+      "goalsAgainst": 22,
+      "points": 21
     },
     {
       "position": 3,
       "team": "Curti Zona FC",
-      "played": 7,
-      "wins": 3,
+      "played": 8,
+      "wins": 4,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 20,
-      "goalsAgainst": 17,
-      "points": 11
+      "goalsFor": 25,
+      "goalsAgainst": 21,
+      "points": 14
     },
     {
       "position": 4,
       "team": "Jameson FC",
-      "played": 7,
+      "played": 8,
       "wins": 3,
       "draws": 2,
-      "losses": 2,
-      "goalsFor": 19,
-      "goalsAgainst": 18,
+      "losses": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 23,
       "points": 11
     },
     {
@@ -201,24 +201,24 @@
     },
     {
       "position": 6,
-      "team": "Eleven K",
-      "played": 7,
-      "wins": 2,
-      "draws": 1,
-      "losses": 4,
-      "goalsFor": 15,
-      "goalsAgainst": 22,
+      "team": "ACMI",
+      "played": 8,
+      "wins": 1,
+      "draws": 4,
+      "losses": 3,
+      "goalsFor": 18,
+      "goalsAgainst": 30,
       "points": 7
     },
     {
       "position": 7,
-      "team": "ACMI",
-      "played": 7,
-      "wins": 1,
-      "draws": 4,
-      "losses": 2,
-      "goalsFor": 13,
-      "goalsAgainst": 23,
+      "team": "Eleven K",
+      "played": 8,
+      "wins": 2,
+      "draws": 1,
+      "losses": 5,
+      "goalsFor": 18,
+      "goalsAgainst": 31,
       "points": 7
     },
     {
@@ -273,9 +273,9 @@
     {
       "playerId": "mygol-39112",
       "playerName": "Mamadu Djaló",
-      "appearances": 5,
+      "appearances": 6,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "yellowCards": 1,
       "redCards": 1
     },
@@ -298,6 +298,15 @@
       "redCards": 0
     },
     {
+      "playerId": "mygol-42196",
+      "playerName": "Sérgio Carvalho",
+      "appearances": 1,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0
+    },
+    {
       "playerId": "jonicas",
       "playerName": "João Figueira",
       "appearances": 6,
@@ -309,16 +318,16 @@
     {
       "playerId": "andre",
       "playerName": "André Lopes",
-      "appearances": 5,
+      "appearances": 6,
       "goals": 1,
       "assists": 0,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "redCards": 1
     },
     {
       "playerId": "mygol-39902",
       "playerName": "João Almeida",
-      "appearances": 5,
+      "appearances": 6,
       "goals": 0,
       "assists": 0,
       "yellowCards": 1,
@@ -327,7 +336,7 @@
     {
       "playerId": "filipe",
       "playerName": "Filipe Campos",
-      "appearances": 6,
+      "appearances": 7,
       "goals": 0,
       "assists": 0,
       "yellowCards": 0,
@@ -345,8 +354,8 @@
     {
       "playerId": "pedrinho",
       "playerName": "Pedro Correia",
-      "appearances": 5,
-      "goals": 2,
+      "appearances": 6,
+      "goals": 3,
       "assists": 0,
       "yellowCards": 5,
       "redCards": 0
@@ -354,8 +363,8 @@
     {
       "playerId": "jorge",
       "playerName": "Jorge Ambrósio",
-      "appearances": 6,
-      "goals": 3,
+      "appearances": 7,
+      "goals": 6,
       "assists": 4,
       "yellowCards": 2,
       "redCards": 0
@@ -363,7 +372,7 @@
     {
       "playerId": "francis",
       "playerName": "Francisco Gonçalves",
-      "appearances": 7,
+      "appearances": 8,
       "goals": 0,
       "assists": 1,
       "yellowCards": 2,
@@ -700,10 +709,10 @@
       "date": "2026-12-06T20:00:00+00:00",
       "home": "ACMI",
       "away": "Calmex FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 5,
+      "awayScore": 7,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-8-3",
@@ -711,10 +720,10 @@
       "date": "2026-12-06T21:00:00+00:00",
       "home": "Jameson FC",
       "away": "Curti Zona FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 5,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-8-4",
@@ -722,10 +731,10 @@
       "date": "2026-12-06T22:00:00+00:00",
       "home": "Eleven K",
       "away": "Estrelas FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 9,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-9-1",
