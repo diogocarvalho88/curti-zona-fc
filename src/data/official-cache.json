@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T22:24:48.200Z",
+  "syncedAt": "2026-12-13T21:52:46.905Z",
   "source": "https://apminifootball.mygol.es/api/teams/9157/details/742",
   "matches": [
     {
@@ -98,8 +98,8 @@
       "date": "2026-12-13T21:00:00+00:00",
       "home": "Curti Zona FC",
       "away": "CD Póvoa de Santo Adrião",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
       "venue": "Funsports Alfragide"
     },
     {
@@ -158,24 +158,24 @@
     {
       "position": 2,
       "team": "Calmex FC",
-      "played": 8,
+      "played": 9,
       "wins": 7,
       "draws": 0,
-      "losses": 1,
-      "goalsFor": 33,
-      "goalsAgainst": 22,
+      "losses": 2,
+      "goalsFor": 37,
+      "goalsAgainst": 28,
       "points": 21
     },
     {
       "position": 3,
       "team": "Curti Zona FC",
-      "played": 8,
-      "wins": 4,
+      "played": 9,
+      "wins": 5,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 25,
+      "goalsFor": 27,
       "goalsAgainst": 21,
-      "points": 14
+      "points": 17
     },
     {
       "position": 4,
@@ -191,16 +191,27 @@
     {
       "position": 5,
       "team": "CD Póvoa de Santo Adrião",
-      "played": 8,
+      "played": 9,
       "wins": 3,
       "draws": 1,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 21,
-      "goalsAgainst": 21,
+      "goalsAgainst": 23,
       "points": 10
     },
     {
       "position": 6,
+      "team": "Eleven K",
+      "played": 9,
+      "wins": 3,
+      "draws": 1,
+      "losses": 5,
+      "goalsFor": 24,
+      "goalsAgainst": 35,
+      "points": 10
+    },
+    {
+      "position": 7,
       "team": "ACMI",
       "played": 8,
       "wins": 1,
@@ -208,17 +219,6 @@
       "losses": 3,
       "goalsFor": 18,
       "goalsAgainst": 30,
-      "points": 7
-    },
-    {
-      "position": 7,
-      "team": "Eleven K",
-      "played": 8,
-      "wins": 2,
-      "draws": 1,
-      "losses": 5,
-      "goalsFor": 18,
-      "goalsAgainst": 31,
       "points": 7
     },
     {
@@ -346,7 +346,7 @@
       "playerId": "peyroteo",
       "playerName": "Bruno Correia",
       "appearances": 6,
-      "goals": 6,
+      "goals": 7,
       "assists": 1,
       "yellowCards": 1,
       "redCards": 0
@@ -364,7 +364,7 @@
       "playerId": "jorge",
       "playerName": "Jorge Ambrósio",
       "appearances": 7,
-      "goals": 6,
+      "goals": 7,
       "assists": 4,
       "yellowCards": 2,
       "redCards": 0
@@ -753,10 +753,10 @@
       "date": "2026-12-13T20:00:00+00:00",
       "home": "Calmex FC",
       "away": "Eleven K",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 4,
+      "awayScore": 6,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 4
     },
     {
       "id": "league-9-3",
@@ -764,10 +764,10 @@
       "date": "2026-12-13T21:00:00+00:00",
       "home": "Curti Zona FC",
       "away": "CD Póvoa de Santo Adrião",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 3
     },
     {
       "id": "league-9-4",
