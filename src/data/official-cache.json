@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T21:52:46.905Z",
+  "syncedAt": "2026-12-15T02:03:50.392Z",
   "source": "https://apminifootball.mygol.es/api/teams/9157/details/742",
   "matches": [
     {
@@ -98,8 +98,8 @@
       "date": "2026-12-13T21:00:00+00:00",
       "home": "Curti Zona FC",
       "away": "CD Póvoa de Santo Adrião",
-      "homeScore": 2,
-      "awayScore": 0,
+      "homeScore": 3,
+      "awayScore": 2,
       "venue": "Funsports Alfragide"
     },
     {
@@ -147,13 +147,13 @@
     {
       "position": 1,
       "team": "Estrelas FC",
-      "played": 8,
+      "played": 9,
       "wins": 7,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
-      "goalsFor": 44,
-      "goalsAgainst": 10,
-      "points": 21
+      "goalsFor": 46,
+      "goalsAgainst": 12,
+      "points": 22
     },
     {
       "position": 2,
@@ -173,34 +173,23 @@
       "wins": 5,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 27,
-      "goalsAgainst": 21,
+      "goalsFor": 28,
+      "goalsAgainst": 23,
       "points": 17
     },
     {
       "position": 4,
       "team": "Jameson FC",
-      "played": 8,
+      "played": 9,
       "wins": 3,
-      "draws": 2,
+      "draws": 3,
       "losses": 3,
-      "goalsFor": 23,
-      "goalsAgainst": 23,
-      "points": 11
+      "goalsFor": 25,
+      "goalsAgainst": 25,
+      "points": 12
     },
     {
       "position": 5,
-      "team": "CD Póvoa de Santo Adrião",
-      "played": 9,
-      "wins": 3,
-      "draws": 1,
-      "losses": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 23,
-      "points": 10
-    },
-    {
-      "position": 6,
       "team": "Eleven K",
       "played": 9,
       "wins": 3,
@@ -211,25 +200,36 @@
       "points": 10
     },
     {
-      "position": 7,
+      "position": 6,
       "team": "ACMI",
-      "played": 8,
-      "wins": 1,
+      "played": 9,
+      "wins": 2,
       "draws": 4,
       "losses": 3,
-      "goalsFor": 18,
+      "goalsFor": 21,
       "goalsAgainst": 30,
-      "points": 7
+      "points": 10
+    },
+    {
+      "position": 7,
+      "team": "CD Póvoa de Santo Adrião",
+      "played": 9,
+      "wins": 3,
+      "draws": 1,
+      "losses": 5,
+      "goalsFor": 23,
+      "goalsAgainst": 24,
+      "points": 10
     },
     {
       "position": 8,
       "team": "La Weed Squadra",
-      "played": 8,
+      "played": 9,
       "wins": 0,
       "draws": 0,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 0,
-      "goalsAgainst": 24,
+      "goalsAgainst": 27,
       "points": 0
     }
   ],
@@ -255,7 +255,7 @@
     {
       "playerId": "mygol-38384",
       "playerName": "Ede Ribeiro",
-      "appearances": 1,
+      "appearances": 2,
       "goals": 0,
       "assists": 0,
       "yellowCards": 0,
@@ -273,7 +273,7 @@
     {
       "playerId": "mygol-39112",
       "playerName": "Mamadu Djaló",
-      "appearances": 6,
+      "appearances": 7,
       "goals": 3,
       "assists": 2,
       "yellowCards": 1,
@@ -318,8 +318,8 @@
     {
       "playerId": "andre",
       "playerName": "André Lopes",
-      "appearances": 6,
-      "goals": 1,
+      "appearances": 7,
+      "goals": 2,
       "assists": 0,
       "yellowCards": 3,
       "redCards": 1
@@ -336,7 +336,7 @@
     {
       "playerId": "filipe",
       "playerName": "Filipe Campos",
-      "appearances": 7,
+      "appearances": 8,
       "goals": 0,
       "assists": 0,
       "yellowCards": 0,
@@ -345,16 +345,16 @@
     {
       "playerId": "peyroteo",
       "playerName": "Bruno Correia",
-      "appearances": 6,
+      "appearances": 7,
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "yellowCards": 1,
       "redCards": 0
     },
     {
       "playerId": "pedrinho",
       "playerName": "Pedro Correia",
-      "appearances": 6,
+      "appearances": 7,
       "goals": 3,
       "assists": 0,
       "yellowCards": 5,
@@ -363,7 +363,7 @@
     {
       "playerId": "jorge",
       "playerName": "Jorge Ambrósio",
-      "appearances": 7,
+      "appearances": 8,
       "goals": 7,
       "assists": 4,
       "yellowCards": 2,
@@ -372,7 +372,7 @@
     {
       "playerId": "francis",
       "playerName": "Francisco Gonçalves",
-      "appearances": 8,
+      "appearances": 9,
       "goals": 0,
       "assists": 1,
       "yellowCards": 2,
@@ -742,10 +742,10 @@
       "date": "1901-01-01T00:00:00+00:00",
       "home": "La Weed Squadra",
       "away": "ACMI",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 3,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-9-2",
@@ -756,7 +756,7 @@
       "homeScore": 4,
       "awayScore": 6,
       "venue": "Funsports Alfragide",
-      "status": 4
+      "status": 5
     },
     {
       "id": "league-9-3",
@@ -764,10 +764,10 @@
       "date": "2026-12-13T21:00:00+00:00",
       "home": "Curti Zona FC",
       "away": "CD Póvoa de Santo Adrião",
-      "homeScore": 2,
-      "awayScore": 0,
+      "homeScore": 3,
+      "awayScore": 2,
       "venue": "Funsports Alfragide",
-      "status": 3
+      "status": 5
     },
     {
       "id": "league-9-4",
@@ -775,10 +775,10 @@
       "date": "2026-12-13T22:00:00+00:00",
       "home": "Estrelas FC",
       "away": "Jameson FC",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "venue": "Funsports Alfragide",
-      "status": 1
+      "status": 5
     },
     {
       "id": "league-10-1",
